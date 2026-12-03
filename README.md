@@ -39,8 +39,12 @@
 
 ## Featured Projects
 
-### SentinelaLog👨‍💻
-Access monitoring and anomaly detection system.
+👨‍💻 **[Sentinela.log](https://github.com/Steven794/Projeto_Python)**
+
+· Access monitoring and anomaly detection system.
+&nbsp;&nbsp;
+
+
 
 `Python` `File Handling` `Data Analysis`
 
@@ -49,7 +53,11 @@ A dungeon-based game project focused on exploration, progression and game mechan
 
 `Bitsy` `Game Design` `Pixel Art`
 
-### Noisy Light🚥
+
+🚥 **[NoisyLight](https://github.com/TiagoOEmilio/Noisy-light)**
+
 Traffic light adapted for visually impaired people (in development)
+&nbsp;&nbsp;
+
 
 `Arduino` `C++` `Accessibility`
