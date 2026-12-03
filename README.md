@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" width="500" alt="demo">
+  <img src="craude.gif" width="500" alt="demo">
 </div>
 <div align="center">
 # Gustavo Almeida Borba
