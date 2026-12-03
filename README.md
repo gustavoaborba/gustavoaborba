@@ -2,7 +2,7 @@
   <img src="craude.gif" width="2000" alt="demo">
 </div>
 <div align="center">
-# Gustavo Almeida Borba
+## Gustavo Almeida Borba
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%" />
