@@ -35,7 +35,7 @@
 
 👨‍💻 **[Sentinela.log](https://github.com/Steven794/Projeto_Python)**
 
-· Access monitoring and anomaly detection system.
+ Access monitoring and anomaly detection system.
 &nbsp;&nbsp;
 
 
