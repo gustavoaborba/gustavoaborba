@@ -43,7 +43,8 @@
 
 `Python` `File Handling` `Data Analysis`
 
-### Sacred Dungeons🎮
+🎮 **[Sacred Dungeons](https://github.com/LucasCalumbi2/Sacred-Dungeons-game)**
+
 A dungeon-based game project focused on exploration, progression and game mechanics.
 
 `Bitsy` `Game Design` `Pixel Art`
