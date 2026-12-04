@@ -24,6 +24,7 @@
 - 💻 Interested in software development and technology
 - 🌱 Currently learning Python, JavaScript and C++
 - 🔍 Always looking for new challenges and opportunities to learn
+- 🌐Check out my portfolio: https://gustavoaborba.github.io
 
 ## Tech Stack
 
